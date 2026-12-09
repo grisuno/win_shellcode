@@ -1,5 +1,5 @@
 #!/bin/bash
-sudo apt install python3-pip python3-venv
-python3 -m venv env
-source env/bin/activate
-pip install -r requirements.txt
+# Install the runtime dependencies into the interpreter that will run app.py.
+# No private venv: the LazyOwn addon executes `python3 app.py` from this
+# directory, so keystone must live in that same environment.
+python3 -m pip install -r requirements.txt
